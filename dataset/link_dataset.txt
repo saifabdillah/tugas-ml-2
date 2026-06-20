@@ -1,0 +1,8 @@
+# Link Sumber Dataset
+
+## Eksperimen 1: CIFAR-10
+- Built-in TensorFlow/Keras: `keras.datasets.cifar10`.
+
+## Eksperimen 2: Cats vs Dogs
+- TensorFlow Datasets: https://www.tensorflow.org/datasets/catalog/cats_vs_dogs
+- Kaggle: https://www.kaggle.com/c/dogs-vs-cats/data
